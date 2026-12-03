@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17251d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Medieval Kingdom">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Medieval Kingdom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="brand"><span class="crest">♜</span><div><b>MEDIEVAL KINGDOM</b><small>Королевство начинается здесь</small></div></div>
+  <div class="resources">
+    <span>🪵 <b id="wood">120</b></span><span>🪨 <b id="stone">80</b></span><span>🪙 <b id="gold">150</b></span>
+  </div>
+</header>
+<main>
+  <section class="hud"><div><b id="day">День 1</b><small id="status">Ваше поселение процветает</small></div><button id="questBtn">📜 Задания</button></section>
+  <div class="world-wrap">
+    <div id="world" class="world">
+      <div class="river"></div><div class="forest f1">🌲🌲</div><div class="forest f2">🌲🌲🌲</div>
+      <div class="mountain">⛰️</div>
+      <div class="path"></div>
+      <div class="tile townhall" data-name="Ратуша"><span>🏰</span><small>Ратуша</small></div>
+      <div class="tile farm" data-name="Ферма"><span>🌾</span><small>Ферма</small></div>
+      <div class="tile house" data-name="Дом"><span>🏠</span><small>Дом</small></div>
+      <div class="tile barracks" data-name="Казармы"><span>⚔️</span><small>Казармы</small></div>
+      <div id="built"></div>
+      <div class="hero">🛡️</div>
+      <div class="enemy" id="enemy">👹</div>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="panel-head"><div><b id="panelTitle">Королевство</b><small id="panelText">Развивайте поселение и защищайте земли</small></div><span class="level">Ур. 1</span></div>
+    <div class="actions">
+      <button data-action="wood">🪓<span>Добыть дерево</span></button>
+      <button data-action="stone">⛏️<span>Добыть камень</span></button>
+      <button data-action="gold">🪙<span>Собрать налог</span></button>
+      <button data-action="train">⚔️<span>Нанять стража</span></button>
+    </div>
+    <div class="build-head">Строительство</div>
+    <div class="builds">
+      <button data-build="house">🏠 Дом <small>40🪵 20🪨</small></button>
+      <button data-build="farm">🌾 Ферма <small>50🪵 10🪨</small></button>
+      <button data-build="tower">🗼 Башня <small>60🪵 50🪨</small></button>
+      <button data-build="wall">🧱 Стена <small>20🪵 30🪨</small></button>
+    </div>
+    <div class="bottomline"><span>👥 Жители: <b id="people">8</b></span><span>🛡️ Стража: <b id="guards">2</b></span><button id="attack">Атаковать врага</button></div>
+  </section>
+</main>
+<nav><button class="active">🏰<small>Город</small></button><button id="mapBtn">🗺️<small>Карта</small></button><button id="armyBtn">⚔️<small>Армия</small></button><button id="settingsBtn">⚙️<small>Меню</small></button></nav>
+<div id="toast"></div>
+</div>
+<script src="game.js"></script>
+</body></html>
